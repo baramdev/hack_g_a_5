@@ -6,10 +6,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: comando 1
-        run: |
-          whoami
-          pwd
-          date
-          uname -a
-          echo "Varios comandos en un solo step"
-          ls -la
+        run: whoami
+
+      - name: comando 2
+        run: pwd
+
+      - name: comando 3
+        run: date
+
+      - name: comando 4
+        run: uname -a
+
+      - name: comando 5
+        run: echo "Varios comandos en un solo step"
+
+      - name: comando 6
+        run: ls -la
